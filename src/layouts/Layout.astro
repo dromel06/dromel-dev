@@ -4,12 +4,55 @@ import "../styles/global.css";
 
 <!doctype html>
 <html lang="en">
-    <head>
+   <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width" />
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
         <meta name="generator" content={Astro.generator} />
-        <title>Dromel Dev</title>
+    
+        <title>Dromel Dev | Desarrollo de Software</title>
+    
+        <!-- SEO -->
+        <meta
+            name="description"
+            content="Desarrollo de software, aplicaciones web, APIs, sistemas empresariales y soluciones tecnológicas a medida."
+        />
+        <meta
+            name="keywords"
+            content="desarrollo web, software, APIs, backend, frontend, Astro, Laravel, PHP, JavaScript"
+        />
+        <meta name="author" content="Dromel Dev" />
+        <meta name="robots" content="index, follow" />
+    
+        <!-- Canonical -->
+        <link rel="canonical" href="https://dromel.dev/" />
+    
+        <!-- Open Graph -->
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Dromel Dev" />
+        <meta property="og:locale" content="es_PA" />
+        <meta property="og:title" content="Dromel Dev | Desarrollo de Software" />
+        <meta
+            property="og:description"
+            content="Desarrollo de software, aplicaciones web, APIs y soluciones tecnológicas a medida."
+        />
+        <meta property="og:url" content="https://dromel.dev/" />
+        <meta property="og:image" content="https://dromel.dev/images/og-image.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Dromel Dev" />
+    
+        <!-- Twitter -->
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Dromel Dev | Desarrollo de Software" />
+        <meta
+            name="twitter:description"
+            content="Desarrollo de software, aplicaciones web, APIs y soluciones tecnológicas."
+        />
+        <meta name="twitter:image" content="https://dromel.dev/images/og-image.jpg" />
+    
+        <!-- Theme -->
+        <meta name="theme-color" content="#0f172a" />
     </head>
     <body class="bg-darken text-grayish">
         <slot />
